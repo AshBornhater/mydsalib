@@ -323,8 +323,6 @@ mydsalib/
 - Generated HTML Javadoc (built from source comments, in repo): [docs/javadoc/index.html](docs/javadoc/index.html)
 - Written API summary: [docs/API_DOCUMENTATION.md](docs/API_DOCUMENTATION.md)
 
-Note: GitHub displays `.html` files in the repository view as source code (text), not as a rendered page. If you clone the repository and open `docs/javadoc/index.html` in a browser, the page will appear normally. For a directly rendered link from GitHub, enable GitHub Pages (see below).
-
 To regenerate the Javadoc HTML files:
 
 ```bash
