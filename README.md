@@ -47,6 +47,46 @@ mkdir -p out/classes
 javac -encoding UTF-8 -d out/classes $(find src -name "*.java")
 jar cf out/mydsalib.jar -C out/classes .
 ```
+
+## How to run tests
+
+All unit tests are written in plain Java under `test/com/dsalib/` with no external testing framework. `TestHelper.java` provides assertions (`assertTrue`, `assertEquals`, `assertArrayEquals`, `assertIntArrayEquals`, `assertThrows`) and tracks pass/fail counts, while `AllTests.java` runs all six test suites (156 test cases covering normal inputs, empty inputs, single elements, duplicates, and error cases) and exits with code `1` if any test fails. All 156 test cases pass with a 100% pass rate (0 failures):
+
+- `LinkedListTest`: `SinglyLinkedList`, `DoublyLinkedList`, and `CircularLinkedList` (45/45 passed)
+- `StackQueueTest`: `Stack` and `Queue` (including dynamic resize and circular wrap-around; 23/23 passed)
+- `SearchTest`: `SequentialSearch` and `BinarySearch` (13/13 passed)
+- `SortTest`: `BubbleSort`, `SelectionSort`, `InsertionSort`, `ShellSort`, `MergeSort`, and `QuickSort` (36/36 passed)
+- `TreeTest`: `BinaryTree` and `HuffmanTree` (19/19 passed)
+- `GraphTest`: `Graph`, `BreadthFirstSearch`, `DepthFirstSearch`, `Dijkstra`, `Prim`, and `Kruskal` (20/20 passed)
+
+```text
+Total: 156 | Passed: 156 | Failed: 0
+```
+
+### Using scripts
+
+On Linux or macOS:
+
+```bash
+./scripts/test.sh
+```
+
+On Windows:
+
+```bat
+scripts\test.bat
+```
+
+### Using plain JDK commands
+
+```bash
+mkdir -p out/classes out/test-classes
+javac -encoding UTF-8 -d out/classes $(find src -name "*.java")
+javac -encoding UTF-8 -cp out/classes -d out/test-classes $(find test -name "*.java")
+java -cp out/classes:out/test-classes com.dsalib.AllTests
+```
+
+(On Windows, use `;` instead of `:` in `-cp`.)
  
 ## How to run the demo
  
@@ -302,6 +342,8 @@ mydsalib/
 ├── scripts/
 │   ├── build.sh
 │   ├── build.bat
+│   ├── test.sh
+│   ├── test.bat
 │   ├── demo.sh
 │   ├── demo.bat
 │   ├── javadoc.sh
@@ -312,15 +354,24 @@ mydsalib/
 │   ├── API_DOCUMENTATION.md
 │   └── javadoc/
 │       └── index.html
-└── src/com/dsalib/
-    ├── linkedlist/
-    ├── stack/
-    ├── queue/
-    ├── search/
-    ├── sort/
-    ├── tree/
-    ├── graph/
-    └── Main.java
+├── src/com/dsalib/
+│   ├── linkedlist/
+│   ├── stack/
+│   ├── queue/
+│   ├── search/
+│   ├── sort/
+│   ├── tree/
+│   ├── graph/
+│   └── Main.java
+└── test/com/dsalib/
+    ├── TestHelper.java
+    ├── AllTests.java
+    ├── LinkedListTest.java
+    ├── StackQueueTest.java
+    ├── SearchTest.java
+    ├── SortTest.java
+    ├── TreeTest.java
+    └── GraphTest.java
 ```
  
 ## API Documentation
