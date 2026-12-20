@@ -31,4 +31,4 @@ This package provides linear linked list structures built around the `LinkedList
 
 ## API documentation
 
-Full method signatures and parameter details are listed in [API_DOCUMENTATION.md](https://ashbornhater.github.io/mydsalib/javadoc/com/dsalib/linkedlist/package-summary.html).
+Full method signatures and parameter details are listed in [API_DOCUMENTATION](https://ashbornhater.github.io/mydsalib/javadoc/com/dsalib/linkedlist/package-summary.html).

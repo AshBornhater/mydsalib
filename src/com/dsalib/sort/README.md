@@ -28,4 +28,4 @@ This package provides six in-place sorting algorithms for generic `T[]` arrays w
 
 ## API documentation
 
-Full method signatures and parameter details are listed in [API_DOCUMENTATION.md](https://ashbornhater.github.io/mydsalib/javadoc/com/dsalib/sort/package-summary.html).
+Full method signatures and parameter details are listed in [API_DOCUMENTATION](https://ashbornhater.github.io/mydsalib/javadoc/com/dsalib/sort/package-summary.html).

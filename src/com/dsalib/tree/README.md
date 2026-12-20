@@ -28,4 +28,4 @@ This package implements a general binary tree and a Huffman coding tree for ASCI
 
 ## API documentation
 
-Full method signatures and parameter details are listed in [API_DOCUMENTATION.md](https://ashbornhater.github.io/mydsalib/javadoc/com/dsalib/tree/package-summary.html).
+Full method signatures and parameter details are listed in [API_DOCUMENTATION](https://ashbornhater.github.io/mydsalib/javadoc/com/dsalib/tree/package-summary.html).

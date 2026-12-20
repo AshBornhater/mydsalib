@@ -25,4 +25,4 @@ This package implements a Last-In, First-Out (LIFO) stack backed by a resizable 
 
 ## API documentation
 
-Full method signatures and parameter details are listed in [API_DOCUMENTATION.md](https://ashbornhater.github.io/mydsalib/javadoc/com/dsalib/stack/package-summary.html).
+Full method signatures and parameter details are listed in [API_DOCUMENTATION](https://ashbornhater.github.io/mydsalib/javadoc/com/dsalib/stack/package-summary.html).
