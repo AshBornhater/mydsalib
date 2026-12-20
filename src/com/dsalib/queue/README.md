@@ -25,4 +25,4 @@ This package implements a First-In, First-Out (FIFO) queue using a circular `Obj
 
 ## API documentation
 
-Full method signatures and parameter details are listed in [API_DOCUMENTATION.md](../../../../docs/API_DOCUMENTATION.md#package-comdsalibqueue).
+Full method signatures and parameter details are listed in [API_DOCUMENTATION.md](https://ashbornhater.github.io/mydsalib/javadoc/com/dsalib/queue/package-summary.html).
