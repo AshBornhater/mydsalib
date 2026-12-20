@@ -325,7 +325,7 @@ mydsalib/
  
 ## API Documentation
  
-- View Javadoc online (rendered as a web page): [https://AshBornhater.github.io/mydsalib/javadoc/](https://AshBornhater.github.io/mydsalib/javadoc/)
+- View Javadoc online (rendered as a web page): [API_DOCUMENTATION](https://AshBornhater.github.io/mydsalib/javadoc/)
 - Generated HTML Javadoc (built from source comments, in repo): [docs/javadoc/index.html](docs/javadoc/index.html)
 - Written API summary: [docs/API_DOCUMENTATION.md](docs/API_DOCUMENTATION.md)
  
