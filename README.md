@@ -7,7 +7,7 @@
 `mydsalib` is the final project for the Data Structures and Algorithms course. It collects the topics from the course in one library. Everything is written by hand instead of using the Java standard collections, so node linking, array resizing, and edge relaxation are all handled directly in the code.
  
 Each structure has an abstract data type interface (`LinkedListADT<T>`, `StackADT<T>`, `QueueADT<T>`, `BinaryTreeADT<T>`, `GraphADT`) that is kept separate from its implementations. The `docs/` folder holds the Javadoc, a written API summary, and a technical report with the design notes, time complexity table, and test summary.
- 
+
 ## Features
  
 - Linked lists (`LinkedListADT<T>`): `SinglyLinkedList<T>`, `DoublyLinkedList<T>`, `CircularLinkedList<T>`
@@ -328,8 +328,6 @@ mydsalib/
 - View Javadoc online (rendered as a web page): [https://AshBornhater.github.io/mydsalib/javadoc/](https://AshBornhater.github.io/mydsalib/javadoc/)
 - Generated HTML Javadoc (built from source comments, in repo): [docs/javadoc/index.html](docs/javadoc/index.html)
 - Written API summary: [docs/API_DOCUMENTATION.md](docs/API_DOCUMENTATION.md)
- 
-Note: GitHub displays `.html` files in the repository view as source code (text), not as a rendered page. If you clone the repository and open `docs/javadoc/index.html` in a browser, the page will appear normally. For a directly rendered link from GitHub, enable GitHub Pages (see below).
  
 To regenerate the Javadoc HTML files:
  
