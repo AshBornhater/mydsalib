@@ -1,5 +1,8 @@
 # mydsalib
  
+**Author:** Lalu Muhammad Izza Abda Maulana  
+**Student ID:** F1D02510067
+
 `mydsalib` is a Java 17 library of data structures and algorithms built from scratch with arrays and node classes under the root package `com.dsalib`. It uses no external libraries, no `java.util` collections, and no Maven or Gradle plugins.
  
 ## About This Project
@@ -349,7 +352,6 @@ mydsalib/
 │   ├── javadoc.sh
 │   └── javadoc.bat
 ├── docs/
-│   ├── .nojekyll
 │   ├── TECHNICAL_REPORT.md
 │   ├── API_DOCUMENTATION.md
 │   └── javadoc/
