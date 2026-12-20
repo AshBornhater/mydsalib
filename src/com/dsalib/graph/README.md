@@ -36,4 +36,4 @@ This package implements a weighted adjacency list graph along with traversal, sh
 
 ## API documentation
 
-Full method signatures and parameter details are listed in [API_DOCUMENTATION.md](../../../../docs/API_DOCUMENTATION.md#package-comdsalibgraph).
+Full method signatures and parameter details are listed in [API_DOCUMENTATION.md](https://ashbornhater.github.io/mydsalib/javadoc/com/dsalib/graph/package-summary.html).
