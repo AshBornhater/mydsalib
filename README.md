@@ -352,7 +352,6 @@ mydsalib/
 │   ├── javadoc.sh
 │   └── javadoc.bat
 ├── docs/
-│   ├── .nojekyll
 │   ├── TECHNICAL_REPORT.md
 │   ├── API_DOCUMENTATION.md
 │   └── javadoc/
