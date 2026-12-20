@@ -319,11 +319,11 @@ mydsalib/
 
 ## API Documentation
 
-- Lihat Javadoc online (dirender sebagai halaman web): [https://AshBornhater.github.io/mydsalib/javadoc/](https://AshBornhater.github.io/mydsalib/javadoc/)
-- Generated HTML Javadoc (built from source comments, dalam repo): [docs/javadoc/index.html](docs/javadoc/index.html)
+- View Javadoc online (rendered as a web page): [https://<github-username>.github.io/mydsalib/javadoc/](https://<github-username>.github.io/mydsalib/javadoc/)
+- Generated HTML Javadoc (built from source comments, in repo): [docs/javadoc/index.html](docs/javadoc/index.html)
 - Written API summary: [docs/API_DOCUMENTATION.md](docs/API_DOCUMENTATION.md)
 
-Catatan: GitHub menampilkan file `.html` di tampilan repositori sebagai kode sumber (teks), bukan sebagai halaman yang dirender. Jika Anda clone repositori dan buka `docs/javadoc/index.html` di browser, halaman akan muncul normal. Untuk tautan yang langsung dirender dari GitHub, aktifkan GitHub Pages (lihat bawah).
+Note: GitHub displays `.html` files in the repository view as source code (text), not as a rendered page. If you clone the repository and open `docs/javadoc/index.html` in a browser, the page will appear normally. For a directly rendered link from GitHub, enable GitHub Pages (see below).
 
 To regenerate the Javadoc HTML files:
 
