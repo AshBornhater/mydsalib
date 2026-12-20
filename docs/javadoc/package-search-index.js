@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.dsalib"},{"l":"com.dsalib.graph"},{"l":"com.dsalib.linkedlist"},{"l":"com.dsalib.queue"},{"l":"com.dsalib.search"},{"l":"com.dsalib.sort"},{"l":"com.dsalib.stack"},{"l":"com.dsalib.tree"}];updateSearchResults();
