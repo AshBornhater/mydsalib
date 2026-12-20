@@ -20,4 +20,4 @@ This package contains array searching algorithms for generic `T[]` arrays whose 
 
 ## API documentation
 
-Full method signatures and parameter details are listed in [API_DOCUMENTATION.md](../../../../docs/API_DOCUMENTATION.md#package-comdsalibsearch).
+Full method signatures and parameter details are listed in [API_DOCUMENTATION.md](https://ashbornhater.github.io/mydsalib/javadoc/com/dsalib/search/package-summary.html).
