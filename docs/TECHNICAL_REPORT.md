@@ -1,7 +1,7 @@
 # Technical report: mydsalib
 
-**Student Name:** [Student Name]  
-**Student ID:** [Student ID]  
+**Student Name:** Lalu Muhammad Izza Abda Maulana
+**Student ID:** F1D02510067
 **Course:** Data Structures and Algorithms (Semester 3)  
 **Language:** Java 17
 
