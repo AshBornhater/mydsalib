@@ -1,4 +1,11 @@
 # mydsalib
+
+[![Language](https://img.shields.io/badge/LANGUAGE-JAVA%2017-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
+[![Build](https://img.shields.io/badge/BUILD-JDK-3178C6?style=for-the-badge&logo=openjdk&logoColor=white)](https://docs.oracle.com/en/java/)
+[![Project](https://img.shields.io/badge/PROJECT-DATA%20STRUCTURES-00875A?style=for-the-badge)](#features)
+[![Tests](https://img.shields.io/badge/TESTS-156%20PASSING-2EA44F?style=for-the-badge&logo=checkmarx&logoColor=white)](#how-to-run-tests)
+[![Documentation](https://img.shields.io/badge/DOCUMENTATION-JAVADOC-0969DA?style=for-the-badge&logo=readthedocs&logoColor=white)](https://AshBornhater.github.io/mydsalib/javadoc/)
+[![API](https://img.shields.io/badge/API-JAVA%20API-8250DF?style=for-the-badge&logo=coffeescript&logoColor=white)](docs/API_DOCUMENTATION.md)
  
 **Author:** Lalu Muhammad Izza Abda Maulana  
 **Student ID:** F1D02510067
