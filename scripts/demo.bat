@@ -15,10 +15,10 @@ if errorlevel 1 (
 )
 
 if not exist out\classes mkdir out\classes
-javac -encoding UTF-8 -d out\classes -sourcepath src src\com\dsalib\Main.java
+javac -encoding UTF-8 -d out\classes -sourcepath src src\dsalib\Main.java
 if errorlevel 1 exit /b 1
 
-java -cp out\classes com.dsalib.Main
+java -cp out\classes dsalib.Main
 set EXIT_CODE=%errorlevel%
 echo.
 pause

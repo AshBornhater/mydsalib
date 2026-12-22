@@ -19,7 +19,7 @@ for /r test %%f in (*.java) do (
 javac -encoding UTF-8 -cp out\classes -d out\test-classes !TEST_FILES!
 if errorlevel 1 exit /b 1
 
-java -cp out\classes;out\test-classes com.dsalib.AllTests
+java -cp out\classes;out\test-classes dsalib.AllTests
 set EXIT_CODE=%errorlevel%
 echo.
 pause

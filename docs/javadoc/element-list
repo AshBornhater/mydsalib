@@ -1,8 +1,8 @@
-com.dsalib
-com.dsalib.graph
-com.dsalib.linkedlist
-com.dsalib.queue
-com.dsalib.search
-com.dsalib.sort
-com.dsalib.stack
-com.dsalib.tree
+dsalib
+dsalib.graph
+dsalib.linkedlist
+dsalib.queue
+dsalib.search
+dsalib.sort
+dsalib.stack
+dsalib.tree

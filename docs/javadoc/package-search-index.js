@@ -1,1 +1,1 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.dsalib"},{"l":"com.dsalib.graph"},{"l":"com.dsalib.linkedlist"},{"l":"com.dsalib.queue"},{"l":"com.dsalib.search"},{"l":"com.dsalib.sort"},{"l":"com.dsalib.stack"},{"l":"com.dsalib.tree"}];updateSearchResults();
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"dsalib"},{"l":"dsalib.graph"},{"l":"dsalib.linkedlist"},{"l":"dsalib.queue"},{"l":"dsalib.search"},{"l":"dsalib.sort"},{"l":"dsalib.stack"},{"l":"dsalib.tree"}];updateSearchResults();

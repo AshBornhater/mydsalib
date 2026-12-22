@@ -9,9 +9,9 @@ if ! command -v javac >/dev/null 2>&1 || ! command -v java >/dev/null 2>&1; then
 fi
 
 mkdir -p out/classes
-javac -encoding UTF-8 -d out/classes -sourcepath src src/com/dsalib/Main.java
+javac -encoding UTF-8 -d out/classes -sourcepath src src/dsalib/Main.java
 set +e
-java -cp out/classes com.dsalib.Main
+java -cp out/classes dsalib.Main
 EXIT_CODE=$?
 echo ""
 read -r -p "Press Enter to exit..."

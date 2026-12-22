@@ -1,8 +1,8 @@
 # mydsalib API documentation
 
-This document summarizes every public interface, class, constructor, and method in `mydsalib` (`com.dsalib`). Each entry matches the Javadoc comments in the source files.
+This document summarizes every public interface, class, constructor, and method in `mydsalib` (`dsalib`). Each entry matches the Javadoc comments in the source files.
 
-## Package `com.dsalib.linkedlist`
+## Package `dsalib.linkedlist`
 
 ### `LinkedListADT<T>` (interface)
 
@@ -25,7 +25,7 @@ Implemented by `SinglyLinkedList<T>`, `DoublyLinkedList<T>`, and `CircularLinked
 
 Constructors: `SinglyLinkedList()`, `DoublyLinkedList()`, `CircularLinkedList()` each take no arguments and create an empty list.
 
-## Package `com.dsalib.stack`
+## Package `dsalib.stack`
 
 ### `StackADT<T>` (interface) and `Stack<T>` (class)
 
@@ -42,7 +42,7 @@ Constructors:
 | `size()` | None | `int`: element count | None | `O(1)` |
 | `clear()` | None | `void` | None | `O(n)` in `Stack`, `O(1)` in ADT contract |
 
-## Package `com.dsalib.queue`
+## Package `dsalib.queue`
 
 ### `QueueADT<T>` (interface) and `Queue<T>` (class)
 
@@ -59,7 +59,7 @@ Constructors:
 | `size()` | None | `int`: element count | None | `O(1)` |
 | `clear()` | None | `void` | None | `O(n)` in `Queue`, `O(1)` in ADT contract |
 
-## Package `com.dsalib.search`
+## Package `dsalib.search`
 
 ### `SequentialSearch` and `BinarySearch`
 
@@ -68,7 +68,7 @@ Constructors:
 | `SequentialSearch.search(T[] array, T target)` | `array`: array to search; `target`: value | `int`: index or `-1` | `IllegalArgumentException` if `array` or `target` is null | `O(n)` |
 | `BinarySearch.search(T[] array, T target)` | `array`: sorted ascending array; `target`: value | `int`: index or `-1` | `IllegalArgumentException` if `array` or `target` is null | `O(log n)` |
 
-## Package `com.dsalib.sort`
+## Package `dsalib.sort`
 
 All sorting classes provide `public static <T extends Comparable<T>> void sort(T[] array)`. Each throws `IllegalArgumentException` if `array` is null.
 
@@ -81,7 +81,7 @@ All sorting classes provide `public static <T extends Comparable<T>> void sort(T
 | `MergeSort.sort(T[] array)` | `array`: array to sort | `void` | `IllegalArgumentException` | `O(n log n)` |
 | `QuickSort.sort(T[] array)` | `array`: array to sort | `void` | `IllegalArgumentException` | `O(n log n)` average, `O(n^2)` worst |
 
-## Package `com.dsalib.tree`
+## Package `dsalib.tree`
 
 ### `BinaryTreeADT<T>` (interface) and `BinaryTree<T>` (class)
 
@@ -111,7 +111,7 @@ Constructor: `HuffmanTree()` creates an empty Huffman tree.
 | `decode(String encoded)` | `encoded`: bit string of `'0'` and `'1'` | `String`: decoded text | `IllegalStateException` if not built; `IllegalArgumentException` if invalid | `O(m)` |
 | `getCodeTable()` | None | `String[]`: copy of 256-entry ASCII table | None | `O(1)` |
 
-## Package `com.dsalib.graph`
+## Package `dsalib.graph`
 
 ### `Node` and `Edge`
 

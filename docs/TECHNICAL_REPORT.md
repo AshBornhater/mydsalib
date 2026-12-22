@@ -7,7 +7,7 @@
 
 ## 1. Introduction
 
-`mydsalib` is a standalone Java 17 library of core data structures and algorithms under the root package `com.dsalib`. Every structure and algorithm is built using primitive arrays, generic arrays, and custom node classes without external libraries or `java.util` collection classes. The codebase is organized into seven packages (`linkedlist`, `stack`, `queue`, `search`, `sort`, `tree`, and `graph`) and is compiled, packaged into `out/mydsalib.jar`, documented, and demonstrated with plain JDK tools (`javac`, `jar`, `java`, and `javadoc`).
+`mydsalib` is a standalone Java 17 library of core data structures and algorithms under the root package `dsalib`. Every structure and algorithm is built using primitive arrays, generic arrays, and custom node classes without external libraries or `java.util` collection classes. The codebase is organized into seven packages (`linkedlist`, `stack`, `queue`, `search`, `sort`, `tree`, and `graph`) and is compiled, packaged into `out/mydsalib.jar`, documented, and demonstrated with plain JDK tools (`javac`, `jar`, `java`, and `javadoc`).
 
 ## 2. Library design and ADT principles
 
@@ -92,7 +92,7 @@ Internal node classes in `linkedlist` and `tree` are private static inner classe
 
 ## 5. Demonstration summary
 
-All modules and algorithms are demonstrated end-to-end in `com.dsalib.Main` and executed via `scripts/demo.sh` or `scripts/demo.bat`.
+All modules and algorithms are demonstrated end-to-end in `dsalib.Main` and executed via `scripts/demo.sh` or `scripts/demo.bat`.
 
 | Module | Operations demonstrated in `Main` |
 | --- | --- |

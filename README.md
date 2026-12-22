@@ -10,7 +10,7 @@
 **Author:** Lalu Muhammad Izza Abda Maulana  
 **Student ID:** F1D02510067
 
-`mydsalib` is a Java 17 library of data structures and algorithms built from scratch with arrays and node classes under the root package `com.dsalib`. It uses no external libraries, no `java.util` collections, and no Maven or Gradle plugins.
+`mydsalib` is a Java 17 library of data structures and algorithms built from scratch with arrays and node classes under the root package `dsalib`. It uses no external libraries, no `java.util` collections, and no Maven or Gradle plugins.
  
 ## About This Project
  
@@ -60,7 +60,7 @@ jar cf out/mydsalib.jar -C out/classes .
 
 ## How to run tests
 
-All unit tests are written in plain Java under `test/com/dsalib/` with no external testing framework. `TestHelper.java` provides assertions (`assertTrue`, `assertEquals`, `assertArrayEquals`, `assertIntArrayEquals`, `assertThrows`) and tracks pass/fail counts, while `AllTests.java` runs all six test suites (156 test cases covering normal inputs, empty inputs, single elements, duplicates, and error cases) and exits with code `1` if any test fails. All 156 test cases pass with a 100% pass rate (0 failures):
+All unit tests are written in plain Java under `test/dsalib/` with no external testing framework. `TestHelper.java` provides assertions (`assertTrue`, `assertEquals`, `assertArrayEquals`, `assertIntArrayEquals`, `assertThrows`) and tracks pass/fail counts, while `AllTests.java` runs all six test suites (156 test cases covering normal inputs, empty inputs, single elements, duplicates, and error cases) and exits with code `1` if any test fails. All 156 test cases pass with a 100% pass rate (0 failures):
 
 - `LinkedListTest`: `SinglyLinkedList`, `DoublyLinkedList`, and `CircularLinkedList` (45/45 passed)
 - `StackQueueTest`: `Stack` and `Queue` (including dynamic resize and circular wrap-around; 23/23 passed)
@@ -93,7 +93,7 @@ scripts\test.bat
 mkdir -p out/classes out/test-classes
 javac -encoding UTF-8 -d out/classes $(find src -name "*.java")
 javac -encoding UTF-8 -cp out/classes -d out/test-classes $(find test -name "*.java")
-java -cp out/classes:out/test-classes com.dsalib.AllTests
+java -cp out/classes:out/test-classes dsalib.AllTests
 ```
 
 (On Windows, use `;` instead of `:` in `-cp`.)
@@ -116,8 +116,8 @@ Or using plain JDK commands:
  
 ```bash
 mkdir -p out/classes
-javac -encoding UTF-8 -d out/classes -sourcepath src src/com/dsalib/Main.java
-java -cp out/classes com.dsalib.Main
+javac -encoding UTF-8 -d out/classes -sourcepath src src/dsalib/Main.java
+java -cp out/classes dsalib.Main
 ```
  
 Sample output:
@@ -230,12 +230,12 @@ You can import `mydsalib` in two ways:
    javac -cp out/mydsalib.jar YourProgram.java
    java -cp .:out/mydsalib.jar YourProgram
    ```
-2. Copy the `src/com/dsalib` folder into your project's `src/` directory.
+2. Copy the `src/dsalib` folder into your project's `src/` directory.
  
 Then import the classes you need, for example:
  
 ```java
-import com.dsalib.sort.MergeSort;
+import dsalib.sort.MergeSort;
 ```
  
 ## Usage examples
@@ -243,8 +243,8 @@ import com.dsalib.sort.MergeSort;
 ### Linked lists
  
 ```java
-import com.dsalib.linkedlist.LinkedListADT;
-import com.dsalib.linkedlist.SinglyLinkedList;
+import dsalib.linkedlist.LinkedListADT;
+import dsalib.linkedlist.SinglyLinkedList;
  
 LinkedListADT<String> list = new SinglyLinkedList<String>();
 list.addFirst("A");
@@ -257,8 +257,8 @@ String first = list.removeFirst();
 ### Stack
  
 ```java
-import com.dsalib.stack.Stack;
-import com.dsalib.stack.StackADT;
+import dsalib.stack.Stack;
+import dsalib.stack.StackADT;
  
 StackADT<Integer> stack = new Stack<Integer>();
 stack.push(10);
@@ -269,8 +269,8 @@ int top = stack.pop();
 ### Queue
  
 ```java
-import com.dsalib.queue.Queue;
-import com.dsalib.queue.QueueADT;
+import dsalib.queue.Queue;
+import dsalib.queue.QueueADT;
  
 QueueADT<String> queue = new Queue<String>();
 queue.enqueue("first");
@@ -281,8 +281,8 @@ String front = queue.dequeue();
 ### Searching
  
 ```java
-import com.dsalib.search.BinarySearch;
-import com.dsalib.search.SequentialSearch;
+import dsalib.search.BinarySearch;
+import dsalib.search.SequentialSearch;
  
 Integer[] data = {2, 5, 8, 12, 16};
 int idx1 = SequentialSearch.search(data, 12);
@@ -292,7 +292,7 @@ int idx2 = BinarySearch.search(data, 12);
 ### Sorting
  
 ```java
-import com.dsalib.sort.QuickSort;
+import dsalib.sort.QuickSort;
  
 Integer[] values = {9, 3, 7, 1, 5};
 QuickSort.sort(values);
@@ -303,9 +303,9 @@ QuickSort.sort(values);
 ### Trees
  
 ```java
-import com.dsalib.tree.BinaryTree;
-import com.dsalib.tree.BinaryTreeADT;
-import com.dsalib.tree.HuffmanTree;
+import dsalib.tree.BinaryTree;
+import dsalib.tree.BinaryTreeADT;
+import dsalib.tree.HuffmanTree;
  
 BinaryTreeADT<Integer> tree = new BinaryTree<Integer>();
 tree.insert(1);
@@ -322,13 +322,13 @@ String text = huffman.decode(bits);
 ### Graph and graph algorithms
  
 ```java
-import com.dsalib.graph.BreadthFirstSearch;
-import com.dsalib.graph.DepthFirstSearch;
-import com.dsalib.graph.Dijkstra;
-import com.dsalib.graph.Edge;
-import com.dsalib.graph.Graph;
-import com.dsalib.graph.Kruskal;
-import com.dsalib.graph.Prim;
+import dsalib.graph.BreadthFirstSearch;
+import dsalib.graph.DepthFirstSearch;
+import dsalib.graph.Dijkstra;
+import dsalib.graph.Edge;
+import dsalib.graph.Graph;
+import dsalib.graph.Kruskal;
+import dsalib.graph.Prim;
  
 Graph graph = new Graph(4, false);
 graph.addEdge(0, 1, 4);
@@ -363,7 +363,7 @@ mydsalib/
 │   ├── API_DOCUMENTATION.md
 │   └── javadoc/
 │       └── index.html
-├── src/com/dsalib/
+├── src/dsalib/
 │   ├── linkedlist/
 │   ├── stack/
 │   ├── queue/
@@ -372,7 +372,7 @@ mydsalib/
 │   ├── tree/
 │   ├── graph/
 │   └── Main.java
-└── test/com/dsalib/
+└── test/dsalib/
     ├── TestHelper.java
     ├── AllTests.java
     ├── LinkedListTest.java
